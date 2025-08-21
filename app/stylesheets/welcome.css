@@ -1,0 +1,128 @@
+body {
+  font-family: "Lucida Grande", "Lucida Sans Unicode", "Lucida Sans", Verdana, Tahoma, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  color: #5c5c5c;
+  margin: 0;
+  padding: 20px;
+  background: #fff;
+}
+
+.welcome-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header h1 {
+  font-size: 36px;
+  font-weight: normal;
+  line-height: 38px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 16px;
+  color: #666;
+}
+
+.features {
+  margin-bottom: 40px;
+}
+
+.features h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.features ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.features li:before {
+  content: "✓";
+  color: #78A300;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.faq {
+  margin-bottom: 40px;
+}
+
+.faq-item {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 5px;
+}
+
+.faq-item h3 {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.faq-item p {
+  line-height: 1.5;
+  margin: 0;
+}
+
+.rework-info {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #e8f4fd;
+  border-radius: 5px;
+  border-left: 4px solid #1a73e8;
+}
+
+.rework-info h2 {
+  color: #1a73e8;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.rework-info p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.settings-info {
+  text-align: center;
+  padding: 15px;
+  background-color: #f0f7ff;
+  border-radius: 5px;
+  border: 1px solid #ddeeff;
+}
+
+.settings-info p {
+  margin: 0;
+  font-weight: 500;
+  color: #333;
+}
+
+h2 {
+  color: #333;
+  margin: 30px 0 15px 0;
+}
+
+h3 {
+  color: #333;
+  font-size: 16px;
+  margin-bottom: 10px;
+}

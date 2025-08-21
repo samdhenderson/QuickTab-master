@@ -1,0 +1,22 @@
+# Build outputs
+build/
+build-release/
+dist/
+releases/*.zip
+
+# Development
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (legacy)
+node_modules/
+package-lock.json
+.sass-cache
